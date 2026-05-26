@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Rey Dao-ang | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="welcome-screen">
+        <div class="welcome-content">
+            <h1 class="welcome-text">Welcome</h1>
+            <div class="loading-bar"><div class="loading-progress"></div></div>
+        </div>
+    </div>
+
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Portfolio</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#photography" class="nav-link">Photography</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#reflection" class="nav-link">Reflection</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button id="mobile-toggle" aria-label="Toggle menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home" class="section hero-section">
+        <div class="hero-bg-grid"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="profile-wrapper">
+                    <img src="profile.jpg" alt="John Rey Dao-ang" class="profile-img">
+                    <div class="status-badge">
+                        <span class="status-dot"></span> Open for work
+                    </div>
+                </div>
+                <h1 class="name">John Rey Dao-ang</h1>
+                <p class="title">Full Stack Developer</p>
+                <p class="tagline">STI Fairview College</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/notlike.rey/" target="_blank" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </a>
+                    <a href="https://www.facebook.com/Not.likeRey/" target="_blank" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    </a>
+                    <a href="https://github.com/Daoang" target="_blank" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/johnrey-dao-ang-741726406/" target="_blank" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content glass-card">
+                <div class="about-image-wrapper">
+                    <img src="about-pic.jpg" alt="About Picture" class="about-img" onerror="this.parentElement.style.display='none'">
+                </div>
+                <div class="about-text">
+                    <h3>BSIT Student &amp; Developer</h3>
+                    <p>Hello! I am a 3rd year BSIT student at STI Fairview College and a photographer for the Bytes organization.</p>
+                    <p>I specialize in <strong>Full Stack Development</strong>, focusing on creating inventory systems that streamline business operations. I bridge the gap between complex backend logic and user-friendly frontend design.</p>
+                    <p><strong>Career Objective:</strong> To become a skilled full-stack developer and professional photographer, delivering innovative digital solutions and capturing memorable moments for clients.</p>
+                    <div class="stats-row">
+                        <div class="stat-item"><span class="stat-number">3+</span><span class="stat-label">Years Coding</span></div>
+                        <div class="stat-item"><span class="stat-number">5+</span><span class="stat-label">Projects Built</span></div>
+                        <div class="stat-item"><span class="stat-number">10+</span><span class="stat-label">Events Shot</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+
+                <div class="skill-card glass-card">
+                    <svg viewBox="0 0 24 24" fill="none" class="skill-svg" width="42" height="42"><path d="M8.851 18.56s-.917.534.653.714c1.902.218 2.874.187 4.969-.211 0 0 .552.346 1.321.646-4.699 2.013-10.633-.118-6.943-1.149M8.276 15.933s-1.028.761.542.924c2.032.209 3.636.227 6.413-.308 0 0 .384.389.987.602-5.679 1.661-12.007.13-7.942-1.218M13.116 11.475c1.158 1.333-.304 2.533-.304 2.533s2.939-1.518 1.589-3.418c-1.261-1.772-2.228-2.652 3.007-5.688 0 0-8.216 2.051-4.292 6.573" fill="#f89820"/><path d="M19.33 20.504s.679.559-.747.991c-2.712.822-11.288 1.069-13.669.033-.856-.373.75-.89 1.254-.998.527-.114.828-.093.828-.093-.953-.671-6.156 1.317-2.643 1.887 9.58 1.553 17.462-.7 14.977-1.82M9.292 13.21s-4.362 1.036-1.544 1.412c1.189.159 3.561.123 5.77-.062 1.806-.152 3.618-.477 3.618-.477s-.637.272-.898.517c-3.619.952-10.615.509-8.603-.5 1.805-.888 1.657-.89 1.657-.89M17.116 17.584c3.678-1.909 1.977-3.744.791-3.497-.29.061-.42.114-.42.114s.108-.169.314-.242c2.343-.823 4.145 2.431-.759 3.717 0 0 .057-.051.074-.092" fill="#f89820"/><path d="M14.401 0s2.494 2.494-2.365 6.33c-3.896 3.077-.888 4.832-.001 6.836-2.274-2.053-3.943-3.858-2.824-5.539 1.644-2.469 6.197-3.665 5.19-7.627" fill="#f89820"/><path d="M9.734 23.924c3.529.226 8.947-.125 9.078-1.792 0 0-.247.634-2.914 1.137-3.013.569-6.728.503-8.934.138 0 0 .451.373 2.77.517" fill="#f89820"/></svg>
+                    <h3>Java</h3>
+                    <div class="progress-bar"><div class="progress" data-progress="85"></div></div>
+                </div>
+
+                <div class="skill-card glass-card">
+                    <svg viewBox="0 0 24 24" fill="currentColor" class="skill-svg" width="42" height="42" style="color:#9b59b6"><path d="M1.194 7.543L11.978 1.01l10.817 6.562v13.029L11.978 27.13 1.194 20.572V7.543zm20.568 1.016L11.978 2.59 2.247 8.559v11.96l9.73 5.92 9.786-5.95V8.559zM11.978 4.28l7.73 4.7v9.334l-7.73 4.68-7.699-4.68V8.98l7.699-4.7zm-1.342 4.948v3.494H7.442l-.006-3.494h3.2zm2.69 0h3.2l.005 3.494h-3.205V9.228zm-2.69 7.087v3.494H7.442l-.006-3.494h3.2zm2.69 0h3.2l.005 3.494h-3.205v-3.494z"/></svg>
+                    <h3>C#</h3>
+                    <div class="progress-bar"><div class="progress" data-progress="80"></div></div>
+                </div>
+
+                <div class="skill-card glass-card">
+                    <svg viewBox="0 0 24 24" fill="currentColor" class="skill-svg" width="42" height="42" style="color:#3776ab"><path d="M11.914 0C5.82 0 6.2 2.656 6.2 2.656l.007 2.752h5.814v.826H3.898S0 5.789 0 11.969c0 6.18 3.403 5.96 3.403 5.96h2.031v-2.867s-.109-3.402 3.35-3.402h5.766s3.24.052 3.24-3.13V3.261S18.28 0 11.914 0zm-3.21 1.876a1.056 1.056 0 1 1 0 2.111 1.056 1.056 0 0 1 0-2.111zM24 12.081c0-6.18-3.403-5.96-3.403-5.96h-2.031v2.867s.109 3.402-3.35 3.402H9.45s-3.24-.052-3.24 3.13v5.269S5.72 24 12.086 24c6.178 0 5.808-2.656 5.808-2.656l-.007-2.752h-5.814v-.826h8.123S24 18.211 24 12.031zm-8.09 9.955a1.056 1.056 0 1 1 0-2.111 1.056 1.056 0 0 1 0 2.111z"/></svg>
+                    <h3>Python</h3>
+                    <div class="progress-bar"><div class="progress" data-progress="90"></div></div>
+                </div>
+
+                <div class="skill-card glass-card">
+                    <svg viewBox="0 0 24 24" fill="currentColor" class="skill-svg" width="42" height="42" style="color:#e34f26"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg>
+                    <h3>HTML</h3>
+                    <div class="progress-bar"><div class="progress" data-progress="95"></div></div>
+                </div>
+
+                <div class="skill-card glass-card">
+                    <svg viewBox="0 0 24 24" fill="currentColor" class="skill-svg" width="42" height="42" style="color:#264de4"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg>
+                    <h3>CSS</h3>
+                    <div class="progress-bar"><div class="progress" data-progress="90"></div></div>
+                </div>
+
+                <div class="skill-card glass-card">
+                    <svg viewBox="0 0 24 24" fill="currentColor" class="skill-svg" width="42" height="42" style="color:#f7df1e"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>
+                    <h3>JavaScript</h3>
+                    <div class="progress-bar"><div class="progress" data-progress="88"></div></div>
+                </div>
+
+                <div class="skill-card glass-card">
+                    <svg viewBox="0 0 24 24" fill="currentColor" class="skill-svg" width="42" height="42" style="color:#777bb4"><path d="M7.01 10.207h-.944l-.515 2.648h.838c.556 0 .97-.105 1.242-.314.272-.21.455-.559.55-1.049.092-.47.05-.802-.124-.995-.174-.193-.523-.29-1.047-.29zM12 .297c-6.63 0-12 5.373-12 12s5.37 12 12 12 12-5.373 12-12S18.63.297 12 .297zm-1.173 9.303h1.714c.924 0 1.574.172 1.949.516.375.344.484.876.327 1.596-.14.656-.455 1.176-.945 1.561-.49.385-1.123.577-1.898.577h-.87l-.454 2.332H9.42l1.407-6.582zm4.4 0h1.14l-1.406 6.582h-1.14l1.406-6.582zm3.195 0h3.39l-.225 1.044h-2.253l-.27 1.27h2.085l-.218 1.02h-2.086l-.462 2.248H17.25l1.173-5.582z"/></svg>
+                    <h3>PHP</h3>
+                    <div class="progress-bar"><div class="progress" data-progress="82"></div></div>
+                </div>
+
+                <div class="skill-card glass-card">
+                    <!-- Rust gear/cog official logo shape -->
+                    <svg viewBox="0 0 128 128" fill="currentColor" class="skill-svg" width="42" height="42" style="color:#dea584">
+                        <path d="M64 0C28.654 0 0 28.654 0 64s28.654 64 64 64 64-28.654 64-64S99.346 0 64 0zm0 10c29.823 0 54 24.177 54 54S93.823 118 64 118 10 93.823 10 64 34.177 10 64 10zm-2 12v8H54v8h16v-8h-8v-8h-4zm-20 4l-4 6.928L46 38.856 42 46h8l2-3.464L56 46h-8l4 6.928L48 58h12l4-6.928L68 58h-4v8h8l4-6.928L80 64h-4v8h12l-4-6.928L88 60h-8l-4 6.928L72 62h8l-4-6.928L80 50H68l-4 6.928L60 50H48l4-6.928L48 38h12l-4-6.928L60 26H48l-6 4zm44 0l6 4-4 6.928L88 38H76l4 6.928L76 50H64l4 6.928L64 62h12l4-6.928L84 62h8l4-6.928L92 50H80l4-6.928L80 38H68l4-6.928L68 26h12zM44 70H32l4 6.928L32 82h12l4-6.928L52 82H40l4 6.928L40 96h12l-4-6.928L52 84h8v-8h-8l-4-6zm40 0l-4 6H72v8h8l4 6.928L80 96h12l-4-6.928L92 84H80l4-6.928L80 70h4zm-28 0v8h8v-8h-8zm-8 26v8h4v-8h-4zm16 0v8h4v-8h-4z"/>
+                    </svg>
+                    <h3>Rust</h3>
+                    <div class="progress-bar"><div class="progress" data-progress="75"></div></div>
+                </div>
+
+                <div class="skill-card glass-card">
+                    <!-- Proper MySQL logo - dolphin fins shape -->
+                    <svg viewBox="0 0 24 24" fill="currentColor" class="skill-svg" width="42" height="42" style="color:#00758f">
+                        <path d="M2 17.5c.667-.167 2.033-.3 2.7 0 .633.283 1.033.767 1.8.8.3.013.7-.067.9-.3.567-.65.033-1.65-.3-2.2-.233-.383-.617-.617-.9-.95-.55-.65-.6-1.667-.25-2.45.317-.717.983-1.217 1.7-1.5.65-.25 1.4-.3 2.1-.2.633.1 1.267.367 1.75.8.233.2.4.45.35.75-.15.05-.35.017-.5-.05-.583-.25-1.217-.467-1.85-.317-.55.133-1.133.567-1.1 1.167.017.433.383.7.683.933.533.4 1.183.617 1.617 1.133.833 1 .833 2.567.083 3.633-.35.5-.833.917-1.383 1.15-.583.25-1.217.3-1.85.25-.7-.067-1.4-.317-1.95-.75-.233-.183-.5-.4-.633-.683-.033-.083-.033-.183.033-.25L7 19c.317-.3.633-.617 1-.85.267.167.617.4.983.417.583.033 1.117-.267 1.367-.8.233-.5.167-1.133-.15-1.567-.25-.333-.633-.533-.967-.75C8.4 15 7.467 14.65 7.067 13.7c-.2-.467-.217-1.017-.033-1.5.15-.4.433-.75.75-1 .267-.217.583-.383.917-.467.3-.083.617-.083.917-.05-.183.133-.4.283-.533.483-.183.267-.25.583-.2.9.033.25.183.483.367.65.117.1.25.2.4.267-.017-.183-.033-.35 0-.517.05-.283.2-.55.4-.767.233-.25.533-.433.833-.567.583-.25 1.25-.3 1.883-.2.583.1 1.167.367 1.567.817.183.2.317.45.3.717L14 12c.633.067 1.267.2 1.85.467.85.383 1.517 1.1 1.8 1.983.1.3.15.617.133.933-.017.35-.133.683-.3.983-.15.267-.367.5-.617.667.117.033.25.067.35.133.417.25.7.683.783 1.15.033.183.033.383-.017.567-.083.333-.3.617-.567.817-.3.217-.667.35-1.033.383-.4.033-.817-.033-1.183-.2-.3-.133-.567-.333-.75-.6-.033-.05-.067-.1-.083-.167.133-.033.283-.033.417-.017.483.067.983-.017 1.4-.267.35-.2.617-.55.667-.95.05-.367-.1-.733-.367-.967-.283-.25-.667-.367-1.017-.383L16 18c-.8-.05-1.65-.05-2.383.317-.467.233-.85.633-1.017 1.133-.133.4-.1.85.067 1.233.183.4.517.717.9.9.333.15.717.217 1.083.2l-.017.017c-.45.4-1.017.65-1.6.717-.617.067-1.25-.05-1.8-.35-.467-.267-.85-.667-1.083-1.133C9.883 20.617 9.8 20 9.9 19.4c.117-.683.483-1.3 1-1.733.45-.383 1.017-.617 1.6-.7.617-.083 1.25 0 1.833.233.25.1.5.233.7.4.05-.317.05-.633 0-.95-.083-.5-.35-.95-.717-1.283-.4-.367-.9-.583-1.417-.667-.567-.083-1.15-.033-1.683.15-.65.233-1.233.667-1.617 1.25-.35.533-.5 1.183-.45 1.8.05.6.283 1.183.65 1.65.333.433.8.767 1.3.95.45.167.95.233 1.433.2-.283.233-.583.433-.917.567-.583.233-1.233.3-1.85.183-.617-.117-1.2-.417-1.633-.867-.383-.4-.617-.917-.683-1.45-.067-.55.033-1.117.283-1.617.25-.5.633-.933 1.1-1.233.05-.033.1-.05.15-.083C9.15 17.133 8.65 17 8.167 16.9 7.6 16.8 7 16.817 6.467 16.983c-.55.183-1.05.517-1.4.967-.3.383-.467.85-.45 1.317.017.483.2.95.5 1.333.317.4.75.683 1.217.833.45.15.933.183 1.4.1-.4.3-.883.483-1.383.533-.567.05-1.15-.067-1.667-.333-.483-.25-.883-.65-1.133-1.117C3.3 20.1 3.183 19.5 3.25 18.917c.083-.617.367-1.2.817-1.617.383-.35.867-.567 1.367-.65.083-.017.167-.033.25-.033C5.45 16.467 5.2 16.1 5 15.717c-.317-.6-.45-1.3-.367-1.967.083-.633.367-1.25.8-1.717.4-.45.933-.767 1.5-.917.517-.133 1.067-.133 1.583 0 .45.117.883.35 1.217.667.05-.35.15-.7.317-1.017.25-.483.633-.9 1.083-1.183.517-.317 1.117-.467 1.717-.45.567.017 1.133.2 1.583.55.333.25.583.6.7.983.233-.05.467-.083.717-.083.6 0 1.2.133 1.733.4.567.283 1.05.717 1.383 1.25.317.5.483 1.083.467 1.667-.017.55-.2 1.1-.5 1.567l.083-.017c.567-.1 1.167-.05 1.7.167.483.2.917.55 1.2 1 .25.4.367.867.317 1.317-.05.467-.267.9-.583 1.233-.3.317-.7.533-1.117.633-.383.083-.783.083-1.167 0l.017-.05c.25-.35.383-.783.35-1.2-.033-.4-.2-.783-.467-1.067-.3-.317-.7-.517-1.117-.583-.383-.05-.783 0-1.133.167l-.033.017C20.4 16.383 20.7 15.633 20.75 14.85c.067-.817-.183-1.65-.667-2.317-.467-.633-1.133-1.1-1.883-1.317-.65-.183-1.35-.183-2 0C15.533 11.4 14.9 11.7 14.417 12.2c-.05-.283-.133-.55-.267-.8-.3-.567-.783-1.017-1.35-1.283-.65-.3-1.383-.383-2.083-.25-.617.117-1.2.4-1.633.85-.4.4-.633.95-.65 1.517-.017.517.15 1.033.45 1.45.05.067.1.133.167.2-.167-.017-.333-.017-.5 0-.617.067-1.217.3-1.7.7-.45.367-.75.883-.833 1.45-.083.533.033 1.1.317 1.567.05.083.117.167.183.233-.283.067-.567.167-.833.3-.617.317-1.083.883-1.233 1.55-.1.433-.067.883.1 1.3.167.4.45.75.8.983.633.433 1.433.6 2.2.467l-.033.067c-.333.683-.367 1.5-.083 2.2.25.633.733 1.167 1.317 1.5.55.317 1.183.467 1.817.433.6-.033 1.183-.233 1.683-.567.45-.3.8-.733 1-1.233.083-.2.133-.417.133-.633H12v-.017c-.383-.017-.75-.133-1.05-.35-.367-.267-.6-.683-.617-1.133-.017-.417.167-.833.467-1.117.283-.267.65-.433 1.033-.467.333-.033.683.017.983.167.267.133.5.35.65.617.133.233.183.5.15.767-.017.15-.067.3-.133.433-.083.167-.2.3-.35.4.067.017.133.05.2.083.35.183.633.483.783.833.133.317.15.683.033 1.017-.117.317-.333.6-.617.783-.267.183-.583.283-.9.3-.283.017-.567-.033-.817-.15-.217-.1-.4-.25-.55-.433-.017.017-.017.033-.033.05-.2.3-.283.65-.233 1 .05.35.233.667.5.9.3.25.683.383 1.067.383.4 0 .8-.15 1.083-.417.267-.25.417-.6.417-.967h.133c.033.067.083.133.117.2.3.517.333 1.167.083 1.717-.233.517-.683.917-1.217 1.1-.5.167-1.05.15-1.533-.067-.45-.2-.817-.567-1-.983C8.45 22.3 8.4 21.817 8.5 21.367c.083-.4.283-.767.567-1.05-.167-.05-.35-.117-.5-.2-.433-.233-.767-.617-.9-1.067-.15-.467-.083-.983.183-1.4.25-.4.65-.683 1.083-.817.417-.133.867-.117 1.267.033.317.117.6.317.8.583.017-.2.05-.383.117-.567.183-.483.567-.883 1.05-1.067.433-.167.917-.167 1.35 0 .4.15.733.45.933.817.183.333.233.717.15 1.083-.083.35-.283.667-.567.883-.033.017-.05.033-.083.05.283.083.55.217.783.4.433.333.717.833.767 1.367.05.5-.117 1.017-.45 1.383-.35.383-.85.617-1.367.633-.483.017-.967-.133-1.333-.433-.183-.15-.333-.333-.433-.533-.133.267-.217.567-.217.867 0 .55.25 1.067.667 1.417.45.367 1.033.533 1.617.483.55-.05 1.083-.3 1.467-.7.35-.367.55-.867.55-1.367 0-.083-.017-.167-.033-.25.233.033.467.033.7 0 .483-.083.933-.333 1.25-.7.3-.35.467-.8.45-1.267-.017-.433-.183-.85-.467-1.167-.3-.35-.717-.567-1.15-.633-.4-.067-.817-.017-1.183.15l.017-.033c.2-.417.267-.883.167-1.333-.1-.433-.367-.833-.733-1.1-.383-.283-.85-.433-1.333-.433-.45 0-.9.133-1.267.4-.333.25-.567.6-.683.983-.05.183-.067.367-.05.55-.233-.183-.433-.4-.583-.65C5.317 18.283 5.2 17.883 5.2 17.5H2z"/>
+                    </svg>
+                    <h3>MySQL</h3>
+                    <div class="progress-bar"><div class="progress" data-progress="85"></div></div>
+                </div>
+
+                <div class="skill-card glass-card">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="skill-svg" width="42" height="42" style="color:#e2b96f">
+                        <circle cx="12" cy="12" r="9"/>
+                        <path d="M12 6v6l4 2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M8 3.5C8 3.5 10 5 12 5s4-1.5 4-1.5" stroke-linecap="round"/>
+                        <path d="M3.5 8s1.5 2 1.5 4-1.5 4-1.5 4" stroke-linecap="round"/>
+                        <path d="M20.5 8s-1.5 2-1.5 4 1.5 4 1.5 4" stroke-linecap="round"/>
+                    </svg>
+                    <h3>Photography</h3>
+                    <div class="progress-bar"><div class="progress" data-progress="88"></div></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PHOTOGRAPHY -->
+    <section id="photography" class="section">
+        <div class="container">
+            <h2 class="section-title">Freelance Photography</h2>
+            <p class="section-subtitle">Capturing life's most precious moments — professionally and with heart.</p>
+            <div class="photo-packages">
+
+                <div class="photo-package glass-card">
+                    <div class="photo-pkg-img">
+                        <img src="wedding.png" alt="Wedding Photography">
+                        <div class="pkg-badge">Most Popular</div>
+                    </div>
+                    <div class="photo-pkg-body">
+                        <h3>Wedding Package</h3>
+                        <div class="pkg-price">&#8369;30,000</div>
+                        <ul class="pkg-features">
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg> Full day coverage (8&ndash;10 hrs)</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg> Church &amp; reception photography</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg> Edited digital photos (300+)</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg> Online gallery delivery</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg> Couple portrait session</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg> USB with all photos</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="photo-package glass-card">
+                    <div class="photo-pkg-img">
+                        <img src="debut.png" alt="Debut Photography">
+                    </div>
+                    <div class="photo-pkg-body">
+                        <h3>Debut Package</h3>
+                        <div class="pkg-price">&#8369;13,000</div>
+                        <ul class="pkg-features">
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg> Full event coverage (6&ndash;8 hrs)</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg> Pre-event &amp; preparation shots</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg> Edited digital photos (200+)</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg> Online gallery delivery</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg> Solo &amp; group shots</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="photo-package glass-card">
+                    <div class="photo-pkg-img">
+                        <img src="birthday.png" alt="Birthday Photography">
+                    </div>
+                    <div class="photo-pkg-body">
+                        <h3>Birthday Package</h3>
+                        <div class="pkg-price">&#8369;3,000</div>
+                        <ul class="pkg-features">
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg> Event coverage (3&ndash;4 hrs)</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg> Edited digital photos (100+)</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg> Online gallery delivery</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg> Family &amp; candid shots</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <h3>Sari-Sari Store POS</h3>
+                        <p>A comprehensive point-of-sale and inventory management system designed specifically for small sari-sari stores.</p>
+                        <div class="tags"><span>Java</span><span>MySQL</span></div>
+                    </div>
+                </div>
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <h3>MartEase System</h3>
+                        <p>An integrated sales and inventory management solution for retail businesses with real-time tracking.</p>
+                        <div class="tags"><span>Java</span><span>MySQL</span></div>
+                    </div>
+                </div>
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <h3>Galaxy Manufacturing</h3>
+                        <p>Enterprise-level inventory and sales management system built to streamline operations and improve efficiency.</p>
+                        <div class="tags"><span>JavaFX</span><span>MySQL</span></div>
+                    </div>
+                </div>
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <div class="project-icon">&#127891;</div>
+                        <h3>STI Grade Calculator</h3>
+                        <p>A grade calculator tool built for STI students to check whether their current grades will pass the semester or reach their targeted passing grade.</p>
+                        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    </div>
+                </div>
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <div class="project-icon">&#127874;</div>
+                        <h3>Birthday Cakes</h3>
+                        <p>An interactive birthday cake web app — click the cake to add candles, then blow into your mic to extinguish them and trigger a surprise Happy Birthday song celebration!</p>
+                        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REFLECTION -->
+    <section id="reflection" class="section">
+        <div class="container">
+            <h2 class="section title">Learning Reflection</h2>
+            <div class="reflection card glass card">
+                <div class="reflection text">
+                    <p>I took an Information Technology course. I learned a lot about how websites and web applications are made. I started with the basics of HTML and CSS. Then I learned about JavaScript and how it makes websites interactive. I also learned about PHP and MySQL which are used to make websites that use data.</p>
+                    <p>One of the things I had to figure out was how to connect the frontend and the backend of a website. I had to make sure that when people filled out forms the website could talk to the database and the server and that everything worked smoothly. I did this by reading the instructions and testing my code a bit at a time and learning from my mistakes with the website.</p>
+                    <p>Another thing I had to work on was making my websites look good on screens and small screens. I learned how to use CSS to make my websites flexible so they look good on screens and small screens. I also learned that making a website look good is not about the code it is about making the website look nice and telling a story with the website design. I was able to use my photography skills to help with the website design.</p>
+                    <p>I learned a lot from the Information Technology course. I feel more confident in my ability to make websites. I know that making a website is not about writing code it is about creating an experience for the people who use the website. I am excited to keep learning and building on what I learned in the Information Technology course and to see how I can use my skills as a web developer and a photographer to make websites and things.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section title">Contact Me</h2>
+            <div class="contact-container glass-card">
+                <div class="contact-info">
+                    <h3>Let's talk about your project</h3>
+                    <p>I'm available for freelance work, photography bookings, and collaboration. Drop me a line!</p>
+                    <div class="info-item">
+                        <div class="icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div><span>Email</span><p>johnreydaoang1@gmail.com</p></div>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.9 12.46 19.79 19.79 0 0 1 1.85 3.9 2 2 0 0 1 3.84 1.72h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 5.94 5.94l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div><span>Phone</span><p>+63 9456109784</p></div>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div><span>Location</span><p>Taguig, Metro Manila</p></div>
+                    </div>
+                </div>
+                <form id="contact-form" class="contact-form">
+                    <input type="hidden" name="access_key" value="c66de33d-88fb-4e79-a41e-70dd3c0fdf46">
+                    <input type="hidden" name="subject" value="New message from Portfolio - John Rey Dao-ang">
+                    <div class="form-group">
+                        <input type="text" id="name" name="from_name" required>
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="from_email" required>
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject_msg" required>
+                        <label for="subject">Subject</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" id="submit-btn" class="btn btn-primary full-width">
+                        Send Message
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2022 John Rey Dao-ang
+            <svg viewBox="0 0 24 24" fill="#e2b96f" width="14" height="14" style="display:inline;vertical-align:middle"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
